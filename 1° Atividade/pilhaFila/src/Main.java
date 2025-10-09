@@ -25,10 +25,19 @@ public class Main {
         * 13. empty()
         *
         * a) Qual o retorno do passo 1?
+        * Vai dar erro.
+        *
         * b) Qual o retorno do passo 4?
+        * c
+        *
         * c) Qual o retorno do passo 5?
+        * 2
+        *
         * d) Qual o retorno do passo 10?
+        * c
+        *
         * e) Qual o retorno do passo 13?
+        * true
         * */
 
         // Vai dar erro.
@@ -90,10 +99,19 @@ public class Main {
         * 13. empty()
         *
         * a) Qual o retorno do passo 1?
+        * Vai dar erro, pois, não há o que retirar.
+        *
         * b) Qual o retorno do passo 4?
+        * Vai dar erro, pois, não há o que mostrar.
+        *
         * c) Qual o retorno do passo 5?
+        * O retorno indica que o tamanho da fila é: 0.
+        *
         * d) Qual o retorno do passo 10?
+        * O retorno indica que d é o head da fila.
+        *
         * e) Qual o retorno do passo 13?
+        * Ele retorna true pois a fila está vázia.
         * */
 
         Fila fila = new Fila();
